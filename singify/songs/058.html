@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Slavíci Z Madridu · Singify</title>
   <script src="../theme.js"></script>
-  <link rel="stylesheet" href="../style.css">
-  <script src="../reader.js" defer></script>
+  <link rel="stylesheet" href="../style.css?v=08e236d928de">
+  <script src="../reader.js?v=099f7831c335" defer></script>
 </head>
 <body>
   <header class="site-header frame">
@@ -22,6 +22,11 @@
           <button type="button" id="key-down" aria-label="Transpose down a semitone">−</button>
           <button type="button" id="key-reset" aria-label="Reset to original key"><span id="key-value" aria-live="polite">0</span></button>
           <button type="button" id="key-up" aria-label="Transpose up a semitone">+</button>
+        </div>
+        <div class="control-group" role="group" aria-label="Song text size">
+          <button type="button" id="font-down" aria-label="Smaller song text">A−</button>
+          <button type="button" id="font-up" aria-label="Larger song text">A+</button>
+          <output id="font-value" class="sr-only"></output>
         </div>
         <div class="control-group" role="group" aria-label="Auto-scroll">
           <button type="button" id="scroll-toggle">Start scroll</button>

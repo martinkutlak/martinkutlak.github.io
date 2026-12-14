@@ -98,7 +98,7 @@ footer { color: var(--muted); font-size: .9rem; }
 .controls, .control-group { display: flex; align-items: center; gap: .35rem; }
 .controls { flex-wrap: wrap; gap: .45rem 1rem; }
 .control-group button, #speed-value { font-size: .875rem; }
-#key-down, #key-up, #speed-down, #speed-up { min-width: 44px; }
+#key-down, #key-up, #font-down, #font-up, #speed-down, #speed-up { min-width: 44px; }
 #key-reset { min-width: 3rem; font-variant-numeric: tabular-nums; }
 #speed-value { min-width: 3.75rem; text-align: center; }
 #scroll-toggle { min-width: 6.4rem; }
@@ -110,7 +110,7 @@ footer { color: var(--muted); font-size: .9rem; }
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: .5rem;
-  font: .9375rem/1.45 ui-monospace, Consolas, monospace;
+  font: var(--chart-font-size, .9375rem)/1.45 ui-monospace, Consolas, monospace;
   font-variant-ligatures: none;
 }
 .chart h2 {
@@ -120,6 +120,16 @@ footer { color: var(--muted); font-size: .9rem; }
 }
 .chart h2:first-child { margin-top: 0; }
 .music-row { width: max-content; min-width: 100%; margin-bottom: .2rem; }
+.chart[data-wrapped] { overflow: visible; }
+.chart[data-wrapped] .music-row { width: auto; min-width: 0; }
+.chart-column {
+  position: absolute;
+  width: 1ch;
+  height: 0;
+  visibility: hidden;
+}
+.music-line + .music-line { margin-top: .3em; }
+.tab-row .music-line + .music-line { margin-top: .75em; }
 .lyric, .chords, .tab-row pre { white-space: pre; }
 .chords {
   position: relative;
