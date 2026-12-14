@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Singify</title>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="catalog.js" defer></script>
+</head>
+<body>
+  <header class="site-header frame">
+    <h1 class="wordmark">Singify <span class="signature">by Martin Kutlak</span></h1>
+    <button class="theme" id="theme" type="button" aria-pressed="false">Dark mode</button>
+  </header>
+  <main class="frame catalog">
+    <label class="sr-only" for="search">Search by song, artist or number</label>
+    <input id="search" type="search" placeholder="Search by song, artist or number" autocomplete="off">
+    <div id="catalog-filters" hidden>
+      <label for="language-filter">Language
+        <select id="language-filter" data-filter="language"><option value="">All languages</option></select>
+      </label>
+      <label for="genre-filter">Genre
+        <select id="genre-filter" data-filter="genres"><option value="">All genres</option></select>
+      </label>
+    </div>
+    <p id="catalog-status" role="status">Loading songs…</p>
+    <ul id="songs"></ul>
+    <footer><p id="collection-date" hidden></p></footer>
+  </main>
+</body>
+</html>
